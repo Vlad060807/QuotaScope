@@ -1,0 +1,27 @@
+1. PASS  total 32505856 B; 6 files
+2. PASS  largest 18874368 B
+3. PASS  9, 3, 0 MiB
+4. PASS  click targets
+5. PASS  no limit
+6. PASS  90%, exact fit and one byte over
+7. PASS  CSV write
+8. PASS  CSV values
+9. PASS  100%
+10. PASS  over by 2 MiB
+11. PASS  copy blocked
+12. PASS  copy accepted
+13. PASS  ancestor limit
+14. PASS  no overwrite
+15. PASS  input validation
+16. PASS  missing folder
+17. PASS  cancellation
+18. PASS  tie by path
+19. PASS  64-bit size
+20. PASS  cycle skipped
+21. PASS  total row and disabled remove action
+22. PASS  positive balance
+23. PASS  negative balance
+24. PASS  unknown balance
+25. PASS  page navigation
+26. PASS  selection after resize
+26 passed

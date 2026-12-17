@@ -1,0 +1,30 @@
+// Windows dialogs, UTF-8
+#pragma code_page(65001)
+#include <windows.h>
+1 24 "app.manifest"
+101 DIALOGEX 0,0,257,101
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU | DS_CENTER
+CAPTION "Квота папки"
+FONT 10, "Segoe UI"
+BEGIN
+ LTEXT "Укажіть ціле число від 1 до 999999999 МіБ.",400,12,11,230,15
+ EDITTEXT 301,12,32,231,18,ES_NUMBER | ES_AUTOHSCROLL | WS_TABSTOP
+ DEFPUSHBUTTON "Зберегти",IDOK,65,66,86,22
+ PUSHBUTTON "Скасувати",IDCANCEL,158,66,85,22
+END
+102 DIALOGEX 0,0,326,202
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU | DS_CENTER
+CAPTION "Системна квота NTFS"
+FONT 10, "Segoe UI"
+BEGIN
+ LTEXT "",306,12,9,302,18
+ LTEXT "Квота поширюється на файли власника на всьому томі. Зміна доступна для наявного запису з примусовим контролем.",401,12,29,303,32
+ LTEXT "Обліковий запис (ПК або домен та ім’я)",402,12,65,298,14
+ EDITTEXT 302,12,82,302,18,ES_AUTOHSCROLL | WS_TABSTOP
+ LTEXT "Новий ліміт, МіБ",403,12,110,97,16
+ EDITTEXT 301,114,107,200,18,ES_NUMBER | ES_AUTOHSCROLL | WS_TABSTOP
+ LTEXT "Зміна ліміту потребує прав адміністратора.",404,12,135,302,16
+ DEFPUSHBUTTON "Переглянути",303,12,165,95,22
+ PUSHBUTTON "Змінити ліміт",304,114,165,99,22
+ PUSHBUTTON "Закрити",IDCANCEL,220,165,94,22
+END
